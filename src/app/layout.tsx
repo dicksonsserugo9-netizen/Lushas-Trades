@@ -11,10 +11,9 @@ export const metadata: Metadata = {
   manifest: "/manifest.json",
   icons: {
     icon: [
-      { url: "/favicon.png", sizes: "48x48", type: "image/png" },
-      { url: "/icons/icon-192.png", sizes: "192x192", type: "image/png" },
+      { url: "/logo.svg", type: "image/svg+xml" },
     ],
-    apple: "/icons/apple-touch-icon.png",
+    apple: "/logo.svg",
   },
   appleWebApp: { capable: true, title: "Lushas", statusBarStyle: "black-translucent" },
   formatDetection: { telephone: false },
