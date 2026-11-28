@@ -338,7 +338,7 @@ export function Providers({ children }: { children: ReactNode }) {
   const notifyBrowser = useCallback((title: string, body: string) => {
     if (typeof Notification === "undefined" || Notification.permission !== "granted") return;
     navigator.serviceWorker?.getRegistration().then((reg) => {
-      if (reg) reg.showNotification(title, { body, icon: "/icons/icon-192.png", tag: "lushas-alert" });
+      if (reg) reg.showNotification(title, { body, icon: "/logo.svg", tag: "lushas-alert" });
       else new Notification(title, { body });
     });
   }, []);
